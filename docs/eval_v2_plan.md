@@ -94,3 +94,34 @@ Scored sizes: contractor 30 (v1: 15), senior 42 (v1: 25).
 | 4 | Mon 11/30 | brain-tumor (last 12) |
 
 v2 baseline is measured on Tue 12/1, after all four batches, before any experiment.
+
+### Schedule update (Thu 12/3)
+
+Progress: 12 of 48 questions written and validated (rag-chatbot 8, kanban 4).
+Remaining: kanban 7 (including the 3 senior-only files), interface-ai 14,
+brain-tumor 15. The original dates above are superseded: the first twelve
+questions took six days (about 2 per day), mostly because of the checks in
+rule 5 below.
+
+5. Before writing a question, grep its anchor phrase across all four repos
+   (`grep -rn -F "<phrase>" corpus_repos/`). Reject the anchor if it appears
+   in more than one file. This caught three of the first eight drafts:
+   v001 (README repeated the cancellation fee), v002 (pricing.txt repeated
+   the keyword limits) and v008 (product_faq.txt mentioned GDPR), each of
+   which would have had two valid answer files.
+
+Target pace is about 4 questions per day. Dates are targets and can move.
+
+| Day | Work |
+|---|---|
+| Fri 12/4 | kanban (4) |
+| Sat 12/5 | kanban (last 3) + interface-ai (1) |
+| Sun 12/6 | interface-ai (4) |
+| Mon 12/7 | interface-ai (4) |
+| Tue 12/8 | interface-ai (last 5) |
+| Wed 12/9 | brain-tumor (4) |
+| Thu 12/10 | brain-tumor (4) |
+| Fri 12/11 | brain-tumor (4) |
+| Sat 12/12 | brain-tumor (last 3) |
+| Sun 12/13 | buffer |
+| Mon 12/14 | measure the v2 baseline (before any experiment) |
