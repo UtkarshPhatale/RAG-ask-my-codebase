@@ -125,3 +125,35 @@ Target pace is about 4 questions per day. Dates are targets and can move.
 | Sat 12/12 | brain-tumor (last 3) |
 | Sun 12/13 | buffer |
 | Mon 12/14 | measure the v2 baseline (before any experiment) |
+
+
+### Schedule update (Thu 12/17)
+
+Done: all 48 questions are written, validated and committed (last commit
+`53b0316`, Wed 12/16). Writing the set ran from 11/27 to 12/16, mostly because
+of the rule 5 checks: a draft was rejected whenever a second ingested file
+stated the same fact.
+
+Final shape: 30 direct, 12 indirect, 6 unanswerable. Scored sizes are
+contractor 30 and senior 42. The senior-only files (10) carry 12 questions:
+`internal/lab_notes.md` and `data/company_handbook.txt` have two each.
+
+The v2 baseline was measured on Tue 12/15 (not Mon 12/14), before any
+experiment. Result and notes: `docs/eval_v2_baseline.md`; raw per-question
+data: `eval/results/v2_baseline_exact_k5.json`. Both roles landed inside the
+prediction range above (contractor 0.80, senior 0.83 hit@5), with 0 leaks.
+
+Refinements to rule 5 learned while writing the set:
+
+- Search only the ingested file types (`*.py *.md *.txt *.sh`), so compiled
+  `.pyc` files do not count as a second answer file.
+- Read each matching line before rejecting. Variable names, imports and
+  words such as "preserving" matching "serving" are not a second answer.
+- Docs and summaries (README.md, EXPERIMENT_LOG.md, COMPLETE_THESIS_SUMMARY.txt,
+  FINDINGS.md) repeat facts often, so check them first.
+- A near-duplicate sibling that states a different fact (for example a loss
+  that mixes Dice with focal loss, not cross-entropy) does not conflict, and
+  makes a good sibling-dependent question.
+
+Next: experiment 1 (path-prefixed chunks), judged against this baseline with
+the keep-or-drop rule above.
