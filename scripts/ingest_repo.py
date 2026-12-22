@@ -44,7 +44,13 @@ CORPUS_ROOT = Path(__file__).parent.parent / "corpus_repos"
 ACCESS_MAP_PATH = Path(__file__).parent.parent / "ingestion" / "access_map.json"
 
 
-def ingest(repo_name: str, client: Client, model: SentenceTransformer, access_map: dict):
+def ingest(
+    repo_name: str,
+    client: Client,
+    model: SentenceTransformer,
+    access_map: dict,
+    path_prefix: bool = False,
+):
     repo_dir = CORPUS_ROOT / repo_name
     if not repo_dir.is_dir():
         print(f"  SKIP: {repo_dir} does not exist")
@@ -75,7 +81,12 @@ def ingest(repo_name: str, client: Client, model: SentenceTransformer, access_ma
         document_id = doc_result.data[0]["id"]
         inserted_documents += 1
 
-        texts = [c.content for c in file_chunks]
+        if path_prefix:
+            # Experiment 1: embed "<repo>/<path>" + newline before the chunk text.
+            # Only the vector changes; the stored content below stays the original.
+            texts = [f"{repo_name}/{path}\n{c.content}" for c in file_chunks]
+        else:
+            texts = [c.content for c in file_chunks]
         embeddings = model.encode(texts).tolist()
 
         rows = [
@@ -107,6 +118,12 @@ def main():
         ],
         help="Which corpus_repos/<name> directory to ingest.",
     )
+    parser.add_argument(
+        "--path-prefix",
+        action="store_true",
+        help="Experiment 1: embed the repo name and path before each chunk's text. "
+        "Stored content is unchanged. Default off.",
+    )
     args = parser.parse_args()
 
     print(f"Loading access map from {ACCESS_MAP_PATH}")
@@ -118,7 +135,7 @@ def main():
     print("Connecting to Supabase with the secret key (ingestion bypasses RLS by design) ...\n")
     client: Client = create_client(SUPABASE_URL, SUPABASE_SECRET_KEY)
 
-    ingest(args.repo_name, client, model, access_map)
+    ingest(args.repo_name, client, model, access_map, path_prefix=args.path_prefix)
 
 
 if __name__ == "__main__":
