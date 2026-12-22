@@ -83,3 +83,19 @@ both directions get listed.
 ## Safety
 
 Local stack only. The hosted Supabase project is not touched.
+
+## Corpus counts before any change (run-plan step 1, recorded Mon 2026-12-21)
+
+Local stack, exact search, no flag. Read from the local database.
+
+| Repo | Documents | Chunks |
+|---|---|---|
+| brain-tumor-segmentation | 96 | 1884 |
+| interface-ai-computer-use-project | 32 | 597 |
+| nextplay_kanban | 17 | 156 |
+| rag-chatbot | 10 | 79 |
+| Total | 155 | 2716 |
+
+After the re-ingest with the flag on, these numbers must match exactly.
+Chunking is unchanged, so only the embeddings are allowed to differ. If the
+counts differ, the ingest went wrong and the eval result is not trusted.
