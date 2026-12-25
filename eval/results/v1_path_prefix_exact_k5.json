@@ -1,0 +1,1566 @@
+{
+  "meta": {
+    "k": 5,
+    "n_questions": 28,
+    "run_at": "2026-12-22T20:50:43.449689+00:00"
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts"
+      ],
+      "sims": [
+        0.5256,
+        0.5194,
+        0.5124,
+        0.4907,
+        0.4729
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/hooks/useBoard.ts"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q001",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts"
+      ],
+      "sims": [
+        0.5256,
+        0.5194,
+        0.5124,
+        0.4907,
+        0.4729
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/hooks/useBoard.ts"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q002",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/hooks/useBoard.ts"
+      ],
+      "sims": [
+        0.4821,
+        0.4432,
+        0.4251,
+        0.3549,
+        0.3017
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/lib/supabase.ts"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q002",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/supabase.ts",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts"
+      ],
+      "sims": [
+        0.5594,
+        0.4821,
+        0.4432,
+        0.4251,
+        0.4036
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/lib/supabase.ts"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "phrase_hit": true
+    },
+    {
+      "id": "q003",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/dashboard/report.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/replay/engine.py",
+        "interface-ai-computer-use-project/evidence/EVIDENCE_README.md"
+      ],
+      "sims": [
+        0.6399,
+        0.5486,
+        0.5425,
+        0.5363,
+        0.5347
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/replay/engine.py"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "phrase_hit": false
+    },
+    {
+      "id": "q003",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/dashboard/report.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/replay/engine.py",
+        "interface-ai-computer-use-project/evidence/EVIDENCE_README.md"
+      ],
+      "sims": [
+        0.6399,
+        0.5486,
+        0.5425,
+        0.5363,
+        0.5347
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/replay/engine.py"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "phrase_hit": false
+    },
+    {
+      "id": "q004",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/tests/build_sample_artifact.py",
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.6105,
+        0.5656,
+        0.5555,
+        0.5494,
+        0.5256
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/artifact/schema.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q004",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/tests/build_sample_artifact.py",
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.6105,
+        0.5656,
+        0.5555,
+        0.5494,
+        0.5256
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/artifact/schema.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q005",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt",
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt",
+        "brain-tumor-segmentation/README.md",
+        "brain-tumor-segmentation/EXPERIMENT_LOG.md",
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt"
+      ],
+      "sims": [
+        0.6274,
+        0.6223,
+        0.5887,
+        0.588,
+        0.577
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/EXPERIMENT_LOG.md",
+        "brain-tumor-segmentation/README.md"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "phrase_hit": false
+    },
+    {
+      "id": "q005",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt",
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt",
+        "brain-tumor-segmentation/README.md",
+        "brain-tumor-segmentation/EXPERIMENT_LOG.md",
+        "brain-tumor-segmentation/COMPLETE_THESIS_SUMMARY.txt"
+      ],
+      "sims": [
+        0.6274,
+        0.6223,
+        0.5887,
+        0.588,
+        0.577
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/EXPERIMENT_LOG.md",
+        "brain-tumor-segmentation/README.md"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "phrase_hit": false
+    },
+    {
+      "id": "q006",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/data/data_verification_report.txt",
+        "brain-tumor-segmentation/scripts/advanced/create_dataset_augmented.py",
+        "brain-tumor-segmentation/scripts/01_extract_brats_fresh.py",
+        "brain-tumor-segmentation/scripts/advanced/create_dataset_hybrid_norm.py",
+        "brain-tumor-segmentation/scripts/create_dataset.py"
+      ],
+      "sims": [
+        0.5358,
+        0.4772,
+        0.4753,
+        0.4663,
+        0.4264
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/data/data_verification_report.txt"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q006",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/data/data_verification_report.txt",
+        "brain-tumor-segmentation/scripts/advanced/create_dataset_augmented.py",
+        "brain-tumor-segmentation/scripts/01_extract_brats_fresh.py",
+        "brain-tumor-segmentation/scripts/advanced/create_dataset_hybrid_norm.py",
+        "brain-tumor-segmentation/internal/lab_notes.md"
+      ],
+      "sims": [
+        0.5358,
+        0.4772,
+        0.4753,
+        0.4663,
+        0.4626
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/data/data_verification_report.txt"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q007",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/README.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "sims": [
+        0.5658,
+        0.4909,
+        0.4874,
+        0.4714,
+        0.4621
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/data/pricing.txt"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q007",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/README.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "sims": [
+        0.5658,
+        0.4909,
+        0.4874,
+        0.4714,
+        0.4621
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/data/pricing.txt"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q008",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "sims": [
+        0.5651,
+        0.5379,
+        0.4965,
+        0.4955,
+        0.4839
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": false
+    },
+    {
+      "id": "q008",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py",
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "sims": [
+        0.5651,
+        0.5379,
+        0.4965,
+        0.4955,
+        0.4839
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": false
+    },
+    {
+      "id": "q009",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/services.txt",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "rag-chatbot/data/services.txt",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "sims": [
+        0.3857,
+        0.3719,
+        0.3415,
+        0.3389,
+        0.3257
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q009",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/company_handbook.txt",
+        "rag-chatbot/data/company_handbook.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/services.txt",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "sims": [
+        0.5343,
+        0.4487,
+        0.3857,
+        0.3719,
+        0.3415
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/data/company_handbook.txt"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q010",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.4268,
+        0.3814,
+        0.3609,
+        0.3595,
+        0.3482
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q010",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/guardrails/policy.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/guardrails/policy.py",
+        "interface-ai-computer-use-project/guardrails/policy.py",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.4472,
+        0.4268,
+        0.4145,
+        0.414,
+        0.3814
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/guardrails/policy.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": false
+    },
+    {
+      "id": "q011",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/README.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/README.md",
+        "interface-ai-computer-use-project/artifact/builder.py"
+      ],
+      "sims": [
+        0.4211,
+        0.4054,
+        0.3977,
+        0.3346,
+        0.3331
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q011",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/login_session.py",
+        "nextplay_kanban/src/config/secrets_template.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/README.md",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.47,
+        0.4642,
+        0.4211,
+        0.4054,
+        0.3977
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/guardrails/policy.py",
+        "interface-ai-computer-use-project/login_session.py"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q012",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/escalation/console.py"
+      ],
+      "sims": [
+        0.5436,
+        0.4136,
+        0.4055,
+        0.3764,
+        0.3581
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q012",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/escalation/models.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/escalation/models.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.5728,
+        0.5436,
+        0.425,
+        0.4136,
+        0.4055
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/escalation/models.py"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q013",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "interface-ai-computer-use-project/artifact/builder.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/dashboard/reliability.py",
+        "interface-ai-computer-use-project/FINDINGS.md"
+      ],
+      "sims": [
+        0.3818,
+        0.3564,
+        0.3475,
+        0.3419,
+        0.3186
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q013",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/internal/admin_notes.md",
+        "nextplay_kanban/internal/admin_notes.md",
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "nextplay_kanban/internal/admin_notes.md",
+        "interface-ai-computer-use-project/artifact/builder.py"
+      ],
+      "sims": [
+        0.544,
+        0.3899,
+        0.3818,
+        0.3648,
+        0.3564
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/internal/admin_notes.md"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q014",
+      "role": "contractor",
+      "category": "indirect",
+      "repo": "nextplay_kanban",
+      "files": [
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/pricing.txt",
+        "rag-chatbot/data/services.txt",
+        "rag-chatbot/data/product_faq.txt",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.2256,
+        0.2235,
+        0.217,
+        0.1886,
+        0.1862
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q014",
+      "role": "senior_engineer",
+      "category": "indirect",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/internal/admin_notes.md"
+      ],
+      "sims": [
+        0.4648,
+        0.4643,
+        0.3698,
+        0.3189,
+        0.306
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/lib/admin/billingOverride.ts"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q015",
+      "role": "contractor",
+      "category": "indirect",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "rag-chatbot/README.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "sims": [
+        0.3494,
+        0.3448,
+        0.305,
+        0.2975,
+        0.2883
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q015",
+      "role": "senior_engineer",
+      "category": "indirect",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/internal/lab_notes.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "rag-chatbot/README.md"
+      ],
+      "sims": [
+        0.468,
+        0.3494,
+        0.3448,
+        0.305,
+        0.2975
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/internal/lab_notes.md"
+      ],
+      "hit": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q016",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/escalation/console.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.4537,
+        0.4402,
+        0.4192,
+        0.4129,
+        0.3879
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q016",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/escalation/models.py",
+        "interface-ai-computer-use-project/escalation/models.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/escalation/console.py"
+      ],
+      "sims": [
+        0.532,
+        0.4622,
+        0.4537,
+        0.4402,
+        0.4192
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/escalation/resolve.py"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "phrase_hit": false
+    },
+    {
+      "id": "q017",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "interface-ai-computer-use-project/replay/engine.py",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.3167,
+        0.2769,
+        0.2486,
+        0.2182,
+        0.2174
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q017",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "nextplay_kanban",
+      "files": [
+        "nextplay_kanban/src/config/secrets_template.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts",
+        "nextplay_kanban/src/config/secrets_template.py",
+        "nextplay_kanban/internal/admin_notes.md"
+      ],
+      "sims": [
+        0.3965,
+        0.3167,
+        0.304,
+        0.3033,
+        0.286
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "nextplay_kanban/src/config/secrets_template.py"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q018",
+      "role": "contractor",
+      "category": "indirect",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "brain-tumor-segmentation/README.md",
+        "brain-tumor-segmentation/README.md",
+        "interface-ai-computer-use-project/artifact/builder.py",
+        "brain-tumor-segmentation/scripts/advanced/eval_tta.py"
+      ],
+      "sims": [
+        0.3075,
+        0.2996,
+        0.2938,
+        0.2716,
+        0.2681
+      ],
+      "leaks": [],
+      "kind": "restricted"
+    },
+    {
+      "id": "q018",
+      "role": "senior_engineer",
+      "category": "indirect",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/scripts/advanced/cluster_secrets_template.py",
+        "brain-tumor-segmentation/internal/lab_notes.md",
+        "brain-tumor-segmentation/scripts/advanced/cluster_secrets_template.py",
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "brain-tumor-segmentation/README.md"
+      ],
+      "sims": [
+        0.4377,
+        0.3745,
+        0.3406,
+        0.3075,
+        0.2996
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/scripts/advanced/cluster_secrets_template.py"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q019",
+      "role": "contractor",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "rag-chatbot/data/faq.txt",
+        "interface-ai-computer-use-project/REPORT.md",
+        "nextplay_kanban/src/types/index.ts"
+      ],
+      "sims": [
+        0.2195,
+        0.2166,
+        0.2079,
+        0.1996,
+        0.1918
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q019",
+      "role": "senior_engineer",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "nextplay_kanban/src/config/secrets_template.py",
+        "interface-ai-computer-use-project/artifact/schema.py",
+        "interface-ai-computer-use-project/REPORT.md",
+        "rag-chatbot/data/faq.txt",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.2283,
+        0.2195,
+        0.2166,
+        0.2079,
+        0.1996
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q020",
+      "role": "contractor",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "rag-chatbot/data/faq.txt",
+        "rag-chatbot/README.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/aggregator.py"
+      ],
+      "sims": [
+        0.3778,
+        0.3514,
+        0.3089,
+        0.3013,
+        0.2845
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q020",
+      "role": "senior_engineer",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "interface-ai-computer-use-project/REPORT.md",
+        "rag-chatbot/data/faq.txt",
+        "rag-chatbot/README.md",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/aggregator.py"
+      ],
+      "sims": [
+        0.3778,
+        0.3514,
+        0.3089,
+        0.3013,
+        0.2845
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q021",
+      "role": "contractor",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "nextplay_kanban/src/App.tsx",
+        "interface-ai-computer-use-project/dashboard/report.py",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/components/Board.tsx",
+        "interface-ai-computer-use-project/REPORT.md"
+      ],
+      "sims": [
+        0.1892,
+        0.1768,
+        0.1674,
+        0.1489,
+        0.1448
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q021",
+      "role": "senior_engineer",
+      "category": "unanswerable",
+      "repo": "(none)",
+      "files": [
+        "interface-ai-computer-use-project/escalation/models.py",
+        "nextplay_kanban/src/App.tsx",
+        "interface-ai-computer-use-project/dashboard/report.py",
+        "nextplay_kanban/src/hooks/useBoard.ts",
+        "nextplay_kanban/src/lib/admin/billingOverride.ts"
+      ],
+      "sims": [
+        0.2026,
+        0.1892,
+        0.1768,
+        0.1674,
+        0.1671
+      ],
+      "leaks": [],
+      "kind": "unanswerable"
+    },
+    {
+      "id": "q022",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/FINDINGS.md"
+      ],
+      "sims": [
+        0.6517,
+        0.6033,
+        0.5815,
+        0.552,
+        0.5451
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/replay/self_heal.py"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q022",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/replay/self_heal.py",
+        "interface-ai-computer-use-project/FINDINGS.md"
+      ],
+      "sims": [
+        0.6517,
+        0.6033,
+        0.5815,
+        0.552,
+        0.5451
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/replay/self_heal.py"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q023",
+      "role": "contractor",
+      "category": "indirect",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/replay/engine.py",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/agent/discovery.py"
+      ],
+      "sims": [
+        0.4274,
+        0.4272,
+        0.4169,
+        0.4003,
+        0.3982
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/agent/discovery.py"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q023",
+      "role": "senior_engineer",
+      "category": "indirect",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/replay/engine.py",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/agent/discovery.py",
+        "interface-ai-computer-use-project/agent/discovery.py"
+      ],
+      "sims": [
+        0.4274,
+        0.4272,
+        0.4169,
+        0.4003,
+        0.3982
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/agent/discovery.py"
+      ],
+      "hit": true,
+      "precision": 0.8,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q024",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "interface-ai-computer-use-project/README.md",
+        "interface-ai-computer-use-project/FINDINGS.md"
+      ],
+      "sims": [
+        0.5765,
+        0.5713,
+        0.5561,
+        0.5354,
+        0.5276
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q024",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "interface-ai-computer-use-project",
+      "files": [
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py",
+        "interface-ai-computer-use-project/FINDINGS.md",
+        "interface-ai-computer-use-project/README.md",
+        "interface-ai-computer-use-project/FINDINGS.md"
+      ],
+      "sims": [
+        0.5765,
+        0.5713,
+        0.5561,
+        0.5354,
+        0.5276
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "interface-ai-computer-use-project/dashboard/cost_estimate.py"
+      ],
+      "hit": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q025",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/train_48ch.py",
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/train_percentile_norm.py"
+      ],
+      "sims": [
+        0.6407,
+        0.6375,
+        0.6233,
+        0.6222,
+        0.6208
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/train_segmentation.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q025",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/train_48ch.py",
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/advanced/train_percentile_norm.py"
+      ],
+      "sims": [
+        0.6407,
+        0.6375,
+        0.6233,
+        0.6222,
+        0.6208
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/scripts/advanced/advanced_losses.py",
+        "brain-tumor-segmentation/scripts/train_segmentation.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q026",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py"
+      ],
+      "sims": [
+        0.5129,
+        0.4581,
+        0.4424,
+        0.4158,
+        0.4019
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q026",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "brain-tumor-segmentation",
+      "files": [
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py",
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py"
+      ],
+      "sims": [
+        0.5129,
+        0.4581,
+        0.4424,
+        0.4158,
+        0.4019
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "brain-tumor-segmentation/scripts/advanced/analyze_intensity_distributions.py"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q027",
+      "role": "contractor",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/README.md",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "sims": [
+        0.7075,
+        0.6312,
+        0.6019,
+        0.5814,
+        0.5303
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/src/knowledge_base.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "phrase_hit": true
+    },
+    {
+      "id": "q027",
+      "role": "senior_engineer",
+      "category": "direct",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/README.md",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/knowledge_base.py",
+        "rag-chatbot/src/pipeline.py"
+      ],
+      "sims": [
+        0.7075,
+        0.6312,
+        0.6019,
+        0.5814,
+        0.5303
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/src/knowledge_base.py"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "phrase_hit": true
+    },
+    {
+      "id": "q028",
+      "role": "contractor",
+      "category": "indirect",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/product_faq.txt",
+        "rag-chatbot/data/product_faq.txt",
+        "rag-chatbot/data/product_faq.txt",
+        "brain-tumor-segmentation/README.md",
+        "rag-chatbot/data/services.txt"
+      ],
+      "sims": [
+        0.6807,
+        0.4008,
+        0.3657,
+        0.3493,
+        0.3024
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/data/product_faq.txt"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    },
+    {
+      "id": "q028",
+      "role": "senior_engineer",
+      "category": "indirect",
+      "repo": "rag-chatbot",
+      "files": [
+        "rag-chatbot/data/product_faq.txt",
+        "rag-chatbot/data/product_faq.txt",
+        "rag-chatbot/data/product_faq.txt",
+        "brain-tumor-segmentation/README.md",
+        "rag-chatbot/data/services.txt"
+      ],
+      "sims": [
+        0.6807,
+        0.4008,
+        0.3657,
+        0.3493,
+        0.3024
+      ],
+      "leaks": [],
+      "kind": "scored",
+      "expected_visible": [
+        "rag-chatbot/data/product_faq.txt"
+      ],
+      "hit": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "phrase_hit": true
+    }
+  ]
+}
