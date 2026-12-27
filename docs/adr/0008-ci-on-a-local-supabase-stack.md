@@ -1,6 +1,6 @@
 # ADR 0008: CI runs against a local Supabase stack, not a second cloud project
 
-Status: Accepted (decision); implementation pending
+Status: Accepted; implemented (`unit.yml` and `local-stack.yml`)
 Date: 2026-10-30
 
 ## Context
