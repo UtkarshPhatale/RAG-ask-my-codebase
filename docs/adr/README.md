@@ -14,3 +14,4 @@ made.
 | [0006](0006-pin-embedder-to-cpu.md) | The query embedder is pinned to CPU: two concurrent requests crashed the MPS (Apple GPU) backend with a segfault inside PyTorch. Found while building the frontend. |
 | [0007](0007-query-logs-in-postgres-with-rls.md) | Query logs are stored in a Postgres table whose access is enforced by RLS (own rows, or all rows for a senior engineer), written in a background task as the caller, instead of a local file read through an application role check. |
 | [0008](0008-ci-on-a-local-supabase-stack.md) | CI runs the RLS suite against a local Supabase stack in Docker instead of a second cloud project, with generation stubbed by default and the eval as a `main`-only gate. Status: accepted and implemented. |
+| [0009](0009-hybrid-keyword-and-vector-search.md) | Proposed: opt-in hybrid search, fusing Postgres full-text search with vector search inside a `SECURITY INVOKER` function, so RLS still applies. |
