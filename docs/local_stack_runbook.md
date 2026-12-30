@@ -30,7 +30,7 @@ copy of the database for tests; the hosted project is never needed for it.
 Migration 005 is a seed file and is skipped on purpose.
 
 ```bash
-for f in db/migrations/001_*.sql db/migrations/002_*.sql db/migrations/003_*.sql db/migrations/004_*.sql db/migrations/006_*.sql db/migrations/007_*.sql db/migrations/008_*.sql db/migrations/009_*.sql db/migrations/010_*.sql; do echo "== $f"; docker exec -i supabase_db_supabase-spike psql -U postgres -v ON_ERROR_STOP=1 -q < "$f" || break; done
+for f in db/migrations/001_*.sql db/migrations/002_*.sql db/migrations/003_*.sql db/migrations/004_*.sql db/migrations/006_*.sql db/migrations/007_*.sql db/migrations/008_*.sql db/migrations/009_*.sql db/migrations/010_*.sql db/migrations/011_*.sql; do echo "== $f"; docker exec -i supabase_db_supabase-spike psql -U postgres -v ON_ERROR_STOP=1 -q < "$f" || break; done
 ```
 
 Then create the fake users and ingest the four repos (see the URL rule above).
