@@ -32,7 +32,7 @@ from pathlib import Path
 from supabase import Client, create_client
 
 from app.config import SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL
-from app.retrieval import retrieve_chunks
+from app.retrieval import SEARCH_MODES, retrieve_chunks
 from ingestion.chunking import load_access_map, resolve_scope
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -165,6 +165,8 @@ def main() -> int:
                 help="exit non-zero if any role's hit@k is below this floor (CI gate)")
     ap.add_argument("--questions", type=Path, default=QUESTIONS,
                     help="question file to score (default eval/questions.jsonl)")
+    ap.add_argument("--search", choices=SEARCH_MODES, default="vector",
+                    help="retrieval function to evaluate (default vector, as /ask)")
     args = ap.parse_args()
     k = args.k
     
@@ -181,10 +183,10 @@ def main() -> int:
     rows = []
     for q in questions:
         for role, client in clients.items():
-            chunks = retrieve_chunks(client, q["question"], match_count=k)
+            chunks = retrieve_chunks(client, q["question"], match_count=k, search=args.search)
             rows.append(score(q, role, chunks, doc_map, access_map))
 
-    print(f"{len(questions)} questions x {len(clients)} roles, k={k}")
+    print(f"{len(questions)} questions x {len(clients)} roles, k={k}, search={args.search}")
 
     # ---- metrics ----
     print_table("OVERALL (by role)", group_by(rows, lambda r: r["role"]), k)
@@ -226,7 +228,7 @@ def main() -> int:
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(
-            {"meta": {"k": k, "n_questions": len(questions),
+            {"meta": {"k": k, "search": args.search, "n_questions": len(questions),
                       "run_at": datetime.now(timezone.utc).isoformat()},
              "rows": rows}, indent=2))
         print(f"\nwrote {args.out}")

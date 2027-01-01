@@ -4,6 +4,9 @@ from supabase import Client
 # Chunks sent to the generator. Decision recorded in docs/eval_baseline.md (k = 5).
 DEFAULT_K = 5
 
+# "hybrid" is opt-in (ADR 0009); /ask uses the default.
+SEARCH_MODES = ("vector", "hybrid")
+
 # Loaded once at import time — same model used at ingestion. Loading per-request
 # would reload ~90MB of weights on every /ask call.
 # Pinned to CPU on purpose. On Apple Silicon, sentence-transformers picks the MPS (Metal)
@@ -18,7 +21,9 @@ def embed_query(text: str) -> list[float]:
     return _embedder.encode(text).tolist()
 
 
-def retrieve_chunks(user_client: Client, question: str, match_count: int = DEFAULT_K) -> list[dict]:
+def retrieve_chunks(
+    user_client: Client, question: str, match_count: int = DEFAULT_K, search: str = "vector"
+) -> list[dict]:
     """
     Retrieves the top-k most similar chunks for `question`, as the
     AUTHENTICATED USER represented by user_client (publishable key + their
@@ -33,12 +38,17 @@ def retrieve_chunks(user_client: Client, question: str, match_count: int = DEFAU
     filtering hiding behind a database function, which defeats the whole
     point of proving enforcement at the retrieval layer.
     """
-    query_embedding = embed_query(question)
+    if search not in SEARCH_MODES:
+        raise ValueError(f"search must be one of {SEARCH_MODES}, got {search!r}")
 
-    result = user_client.rpc(
-        "match_chunks",
-        {"query_embedding": query_embedding, "match_count": match_count},
-    ).execute()
+    params = {"query_embedding": embed_query(question), "match_count": match_count}
+    function = "match_chunks"
+    if search == "hybrid":
+        # Also SECURITY INVOKER (migration 011), so the same RLS policy applies.
+        function = "match_chunks_hybrid"
+        params["query_text"] = question
+
+    result = user_client.rpc(function, params).execute()
 
     return result.data
 
